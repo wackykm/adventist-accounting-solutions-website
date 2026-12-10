@@ -1,3 +1,15 @@
+/* Products menu: close on outside click or Escape. */
+(function () {
+  var menus = document.querySelectorAll('.nav-menu');
+  if (!menus.length) return;
+  document.addEventListener('click', function (e) {
+    menus.forEach(function (m) { if (m.open && !m.contains(e.target)) m.open = false; });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') menus.forEach(function (m) { m.open = false; });
+  });
+})();
+
 /* Hero bar-line chart: hovered bar rises most, neighbors less,
    and the green line tracks the bar tops while they move. */
 (function () {

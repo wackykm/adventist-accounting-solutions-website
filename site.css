@@ -383,3 +383,38 @@ h1, h2, h3 { font-weight: 600; margin: 0; color: var(--ink); letter-spacing: -0.
 .legal svg { width: 20px; height: 20px; flex: none; }
 .legal a { color: var(--on-ink-muted); }
 .legal a:hover { color: var(--on-ink); }
+
+/* Products dropdown */
+.nav-menu { position: relative; }
+.nav-menu summary { list-style: none; cursor: pointer; color: var(--ink-2); display: inline-flex; align-items: center; gap: 8px; }
+.nav-menu summary::-webkit-details-marker { display: none; }
+.nav-menu summary::after {
+  content: ''; width: 6px; height: 6px; margin-top: -3px;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg); transition: transform 0.15s;
+}
+.nav-menu[open] summary { color: var(--ink); }
+.nav-menu[open] summary::after { transform: rotate(-135deg); margin-top: 3px; }
+.nav-menu-panel {
+  position: absolute; top: calc(100% + 14px); left: -14px; z-index: 30;
+  display: grid; gap: 2px; min-width: 290px; padding: 8px;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-lg);
+  box-shadow: 0 16px 40px rgba(10, 10, 10, 0.10);
+}
+.site-nav .nav-menu-panel a { display: block; padding: 10px 12px; border-radius: var(--radius-md); color: var(--ink); font-weight: 500; }
+.site-nav .nav-menu-panel a:hover, .site-nav .nav-menu-panel a[aria-current="page"] { background: var(--subtle); }
+.nav-menu-panel small { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; color: var(--muted); }
+@media (max-width: 860px) { .nav-menu { position: static; } .site-header .wrap { position: relative; } .nav-menu-panel { left: 16px; right: 16px; top: 100%; min-width: 0; } }
+
+/* Product pages */
+.hero-simple .wrap { grid-template-columns: minmax(0, 1fr); }
+.hero-simple h1 { max-width: 18ch; }
+.hero-simple .lede { max-width: 60ch; }
+.hero-simple .label a { color: var(--muted); }
+.hero-simple .label .build-status { margin-left: 10px; vertical-align: 1px; }
+a.build-name { color: var(--ink); text-decoration: none; }
+a.build-name::after { content: ' \2192'; color: var(--muted); font-weight: 400; }
+a.build-name:hover { text-decoration: underline; }
+.more-modules .wrap { padding-top: 0; padding-bottom: var(--section); color: var(--muted); }
+.more-modules a { color: var(--ink); }
+.app-more { max-width: 960px; margin-left: auto; margin-right: auto; }
