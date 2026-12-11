@@ -17,7 +17,7 @@
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
-  <meta name="theme-color" content="#0A0A0A" />
+  <meta name="theme-color" content="#FFFFFF" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
@@ -29,7 +29,8 @@
 <header class="site-header">
   <div class="wrap">
     <a href="/" class="brand" aria-label="StoreUp Financials home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#0A0A0A"/><g fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="miter"><path d="M16 16 L48 48"/><path d="M16 48 L27.7 36.3 M36.3 27.7 L46 18"/><path d="M31 17.5 H46.5 V33"/></g></svg><span class="wm">StoreUp <span>Financials</span></span></a>
-    <nav class="site-nav" aria-label="Main">
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="/#work">What we handle</a>
       <a href="/#pathways">Who we serve</a>
       <details class="nav-menu">
@@ -58,13 +59,13 @@
       <p class="lede">Drivers log trips by scanning a QR code at the vehicle. Mileage and trip purpose stay current without anyone chasing paper logs.</p>
       <div class="hero-actions">
         <a href="mailto:kevinm@storeupfinancials.com" class="btn btn-solid" data-goatcounter-click="email-campus-ops-hero">Contact us</a>
-        <a href="https://calendly.com/kevinm-storeupfinancials" class="btn btn-line" data-goatcounter-click="book-call-campus-ops-hero">Book a demo</a>
+        <a href="https://calendly.com/kevinm-storeupfinancials" class="btn btn-line" data-goatcounter-click="book-call-campus-ops-hero">Book a call</a>
       </div>
       </div>
     </div>
   </section>
 
-  <section class="band on-ink" aria-labelledby="what-h">
+  <section class="band" aria-labelledby="what-h">
     <div class="wrap">
       <p class="intro">Paper mileage logs get lost, filled in late or never totaled. Campus Ops makes logging a trip a ten-second scan and shows any mile that hasn’t been logged.</p>
       <h2 id="what-h" class="h2">What it does</h2>
@@ -79,37 +80,10 @@
     </div>
   </section>
 
-  <section class="pathways" aria-labelledby="ways-h">
-    <div class="wrap">
-      <h2 id="ways-h" class="h2">Two ways to get it.</h2>
-      <div class="paths">
-        <div class="path">
-          <p class="path-kind">On its own</p>
-          <h3>Just the app</h3>
-          <p class="path-tagline">For schools that keep their own business office staff.</p>
-          <ul>
-            <li>Pick the modules your office needs</li>
-            <li>Set up and trained by us</li>
-            <li>A lower price per module when you add more</li>
-          </ul>
-        </div>
-        <div class="path path-featured on-ink">
-          <p class="path-kind">With an accounting plan</p>
-          <h3>App included</h3>
-          <p class="path-tagline">When StoreUp runs your books, the app comes with it.</p>
-          <ul>
-            <li>Every module included</li>
-            <li>New modules and upgrades at no added cost</li>
-            <li>We keep the app and your books in step</li>
-          </ul>
-        </div>
-      </div>
-      <p class="pricing-note">Pricing depends on your school and the modules you use. <a href="mailto:kevinm@storeupfinancials.com" data-goatcounter-click="email-products-pricing">Contact us for pricing.</a></p>
-    </div>
-  </section>
 
   <section class="more-modules">
     <div class="wrap">
+      <p>Use it on its own, or get it included when StoreUp runs your books. <a href="/products/#ways">See both options and how pricing works</a>.</p>
       <p>More modules: <a href="/products/student-accounts/">Student Accounts</a> · <a href="/products/work-coordinator/">Student Work</a> · <a href="/products/maintenance-helpdesk/">Maintenance Requests</a></p>
     </div>
   </section>
@@ -124,10 +98,10 @@
     </div>
   </div>
   <div class="wrap">
-    <p class="legal"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#12B76A"/><g fill="none" stroke="#0A0A0A" stroke-width="7" stroke-linejoin="miter"><path d="M16 16 L48 48"/><path d="M16 48 L27.7 36.3 M36.3 27.7 L46 18"/><path d="M31 17.5 H46.5 V33"/></g></svg>© 2026 StoreUp Financials, LLC · <a href="/privacy.html">Privacy</a></p>
+    <p class="legal"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#12B76A"/><g fill="none" stroke="#0A0A0A" stroke-width="7" stroke-linejoin="miter"><path d="M16 16 L48 48"/><path d="M16 48 L27.7 36.3 M36.3 27.7 L46 18"/><path d="M31 17.5 H46.5 V33"/></g></svg>© 2026 StoreUp Financials, LLC · <a href="/products/">Products</a> · <a href="/systems/">For businesses</a> · <a href="https://app.storeupfinancials.com/login">Sign in</a> · <a href="/privacy.html">Privacy</a></p>
   </div>
 </footer>
 
-<script src="/site.js?v=5" defer></script>
+<script src="/site.js?v=6" defer></script>
 </body>
 </html>
