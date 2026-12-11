@@ -84,3 +84,22 @@
     });
   }
 })();
+
+// Phone menu: the Menu button opens and closes the header links.
+(function () {
+  var btn = document.querySelector('.nav-toggle');
+  var header = document.querySelector('.site-header');
+  if (!btn || !header) return;
+  btn.addEventListener('click', function () {
+    var open = header.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Close' : 'Menu';
+  });
+  header.querySelectorAll('.site-nav a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      header.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', 'false');
+      btn.textContent = 'Menu';
+    });
+  });
+})();
