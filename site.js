@@ -10,6 +10,35 @@
   });
 })();
 
+/* Homepage mobile menu. Other pages keep the wrapping nav. */
+(function () {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('site-nav');
+  if (!toggle || !nav) return;
+
+  function setOpen(open) {
+    nav.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? 'Close' : 'Menu';
+  }
+
+  toggle.addEventListener('click', function () {
+    setOpen(!nav.classList.contains('is-open'));
+  });
+
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setTimeout(function () { setOpen(false); }, 0);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+
+  window.addEventListener('resize', function () {
+    if (window.matchMedia('(min-width: 981px)').matches) setOpen(false);
+  });
+})();
+
 /* Hero bar-line chart: hovered bar rises most, neighbors less,
    and the green line tracks the bar tops while they move. */
 (function () {
@@ -87,6 +116,7 @@
 
 // Phone menu: the Menu button opens and closes the header links.
 (function () {
+  if (document.body.classList.contains('home')) return;
   var btn = document.querySelector('.nav-toggle');
   var header = document.querySelector('.site-header');
   if (!btn || !header) return;
